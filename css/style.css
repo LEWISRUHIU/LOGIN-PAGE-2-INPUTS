@@ -1,0 +1,63 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(../images/simon-berger-aZjw7xI3QAA-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.steph{
+    height: 60%;
+    width: 30%;
+   background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.steph h1{
+    font-weight: bold;
+    margin-top: 30px;
+
+}
+.steph p{
+    font-weight: 400;
+    font-size: small;
+    margin-bottom: 30px;
+}
+.steph input{
+    height: 11%;
+    width: 80%;
+    color: rgb(145, 144, 144);
+    background: lightgray;
+    margin-bottom: 10px;
+    border: none;
+
+
+}
+.steph button{
+    height: 11%;
+    width: 81%;
+    color: beige;
+    background: rgb(64, 153, 163);
+    border: none;
+    margin-bottom: 20px;
+    
+    
+}
+.steph h2{
+    font-size: small;
+    font-weight: 100;
+    margin-top: 10px; 
+    margin-bottom: 20px; 
+
+}
